@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <title>Wendy · 个人作品集</title>
+    <meta
+      name="description"
+      content="Wendy 个人创意作品集：可玩的 3D 梦境世界、千万级原创内容 IP 与 AI 创意工作流。"
+    />
+    <!-- Preload core 3D night valley botanical atlases (414KB total) in parallel with JS -->
+    <link rel="preload" as="image" href="./valley/flowers-atlas.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="./valley/flowers-bokeh.webp" />
+    <link rel="preload" as="image" href="./valley/leaf-fern.webp" />
+    <link rel="preload" as="image" href="./valley/leaf-bokeh.webp" />
+    <!-- Non-blocking China-accessible font mirror so first paint never stalls on Google Fonts -->
+    <link rel="preconnect" href="https://fonts.loli.net" crossorigin />
+    <link
+      href="https://fonts.loli.net/css2?family=Antonio:wght@400&family=Manrope:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <script type="module" crossorigin src="./assets/index-BYKOoBaH.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-dcqVWd8R.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-icons-DHmxsIUh.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-three-BK57XS_v.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D1Pm27EZ.css">
+  </head>
+
+  <body style="background:#000">
+    <div id="root"></div>
+    <script defer src="./api/platform/config.js"></script>
+  </body>
+</html>
